@@ -1,0 +1,9 @@
+# created by virtualenv automatically
+/bin
+/lib
+/share
+/etc
+/data
+/include
+
+__pycache__/*
